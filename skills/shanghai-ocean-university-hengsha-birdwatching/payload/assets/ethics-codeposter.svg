@@ -1,0 +1,92 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="横沙观鸟行为守则海报">
+  <defs>
+    <style>
+      .h0 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 44px; font-weight: 800; fill: #1f2937; }
+      .h1 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 22px; font-weight: 700; }
+      .h2 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 16px; font-weight: 700; }
+      .b  { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 13px; }
+      .bd { font-family: Helvetica, Arial, sans-serif; font-size: 11px; }
+      .lg { font-family: Helvetica, Arial, sans-serif; font-size: 13px; fill: #5a6f45; font-style: italic; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbfaf3"/>
+  <rect x="40" y="40" width="1120" height="720" fill="#fff" stroke="#1f2937" stroke-width="2" rx="20"/>
+  <rect x="40" y="40" width="1120" height="80" fill="#1f2937" rx="20"/>
+  <rect x="40" y="100" width="1120" height="20" fill="#1f2937"/>
+
+  <text x="80" y="92" class="h1" fill="#f2c679">横沙观鸟行为守则</text>
+  <text x="80" y="92" class="h1" fill="#f2c679">/ Hengsha Birding Code of Conduct</text>
+  <text x="1120" y="92" text-anchor="end" class="bd" fill="#f2c679">SKILL · v1.4.0 · 输出骨架,不可关闭</text>
+
+  <text x="60" y="160" class="h0">观察优先 · 记录规范 · 保护至上</text>
+  <text x="60" y="190" class="lg">Watch First · Document Right · Protect Always</text>
+  <line x1="60" y1="210" x2="1140" y2="210" stroke="#1f2937" stroke-width="2"/>
+
+  <g transform="translate(60, 230)">
+    <g transform="translate(0, 0)">
+      <circle cx="40" cy="40" r="30" fill="#1f2937"/>
+      <text x="40" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#f2c679">1</text>
+      <text x="86" y="34" class="h2" fill="#1f2937">保持距离,先观察行为</text>
+      <text x="86" y="56" class="b" fill="#1f2937">鸟类出现警戒姿态立即停止接近与移动。</text>
+      <text x="86" y="76" class="lg">Stop at any alert posture; never press them.</text>
+    </g>
+
+    <g transform="translate(0, 100)">
+      <circle cx="40" cy="40" r="30" fill="#1f2937"/>
+      <text x="40" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#f2c679">2</text>
+      <text x="86" y="34" class="h2" fill="#1f2937">禁用闪光灯 / 鸣声回放 / 无人机</text>
+      <text x="86" y="56" class="b" fill="#1f2937">繁殖期严禁鸣声诱引;无人机不在鸟群上方低空飞行。</text>
+      <text x="86" y="76" class="lg">No flash, playback in breeding season, or low drones over flocks.</text>
+    </g>
+
+    <g transform="translate(0, 200)">
+      <circle cx="40" cy="40" r="30" fill="#1f2937"/>
+      <text x="40" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#f2c679">3</text>
+      <text x="86" y="34" class="h2" fill="#1f2937">不投喂 / 不追逐 / 不捡拾</text>
+      <text x="86" y="56" class="b" fill="#1f2937">不捡鸟卵雏鸟,不采集任何滩涂生物。</text>
+      <text x="86" y="76" class="lg">No feeding, chasing, or collecting eggs, chicks, mudflat life.</text>
+    </g>
+
+    <g transform="translate(0, 300)">
+      <circle cx="40" cy="40" r="30" fill="#1f2937"/>
+      <text x="40" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#f2c679">4</text>
+      <text x="86" y="34" class="h2" fill="#1f2937">稀有物种数据脱敏</text>
+      <text x="86" y="56" class="b" fill="#1f2937">繁殖点位精确坐标不公开传播,脱敏后再分享。</text>
+      <text x="86" y="76" class="lg">Desensitize sensitive breeding points before sharing.</text>
+    </g>
+
+    <g transform="translate(0, 400)">
+      <circle cx="40" cy="40" r="30" fill="#1f2937"/>
+      <text x="40" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#f2c679">5</text>
+      <text x="86" y="34" class="h2" fill="#1f2937">团队紧凑队形 / 小声</text>
+      <text x="86" y="56" class="b" fill="#1f2937">服从现场管控与告示,服从护鸟员/巡护员指令。</text>
+      <text x="86" y="76" class="lg">Stay compact &amp; quiet; follow on-site instructions.</text>
+    </g>
+  </g>
+
+  <g transform="translate(620, 230)">
+    <rect width="500" height="180" fill="#fcd9a6" stroke="#92400e" stroke-width="2" rx="8"/>
+    <text x="20" y="34" class="h2" fill="#92400e">合规依据 / Compliance Base</text>
+    <text x="20" y="62" class="b" fill="#1f2937">《中华人民共和国野生动物保护法》</text>
+    <text x="20" y="82" class="b" fill="#1f2937">《中华人民共和国湿地保护法》</text>
+    <text x="20" y="102" class="b" fill="#1f2937">《崇明世界级生态岛建设》相关管控细则</text>
+    <text x="20" y="122" class="b" fill="#1f2937">上海市、崇明区、横沙乡现场告示</text>
+    <text x="20" y="150" class="bd" fill="#5a6f45">Wildlife Protection Law · Wetland Protection Law</text>
+    <text x="20" y="166" class="bd" fill="#5a6f45">Local regulations of Shanghai / Chongming / Hengsha</text>
+
+    <text x="20" y="200" class="h2" fill="#92400e">数据使用 / Data Use</text>
+    <text x="20" y="226" class="b" fill="#1f2937">所有点位与鸟种记录:公开渠道须脱敏。</text>
+    <text x="20" y="246" class="b" fill="#1f2937">教育/科研使用需保留原始记录作者标识。</text>
+    <text x="20" y="262" class="bd" fill="#5a6f45">Desensitize before any public share; cite original recorders.</text>
+
+    <text x="20" y="294" class="h2" fill="#92400e">声明 / Disclaimer</text>
+    <text x="20" y="320" class="b" fill="#1f2937">本守则为 Skill 默认输出骨架,不可关闭或简化。</text>
+    <text x="20" y="340" class="b" fill="#1f2937">遇现场告示与本守则冲突时,以现场为准。</text>
+    <text x="20" y="356" class="bd" fill="#5a6f45">Always defer to on-site signage when in conflict.</text>
+  </g>
+
+  <g transform="translate(60, 720)">
+    <text x="0" y="0" class="bd" fill="#a3b0ba">上海海洋大学相关学科出品 · CC-BY-4.0 · 横沙岛 · 长江口湿地</text>
+  </g>
+</svg>

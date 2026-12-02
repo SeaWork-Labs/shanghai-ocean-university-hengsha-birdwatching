@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://skillhub.cn/schemas/hengsha-bird-record.v1.json",
+  "title": "Hengsha Bird Record",
+  "version": "1.4.0",
+  "description": "横沙岛及长江口湿地观鸟记录结构化 schema。供脚本校验、Excel 导出、跨年趋势分析使用。",
+  "type": "object",
+  "required": [
+    "record_id",
+    "date",
+    "time",
+    "location_type",
+    "species",
+    "abundance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{6,32}$",
+      "description": "记录唯一标识,建议使用日期+地点+序号,如 2026-04-20-EASTFLAT-001"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "观察日期 ISO 8601"
+    },
+    "time": {
+      "type": "string",
+      "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+      "description": "观察时间 HH:MM"
+    },
+    "location_type": {
+      "type": "string",
+      "enum": [
+        "east-tidalflat",
+        "xinzhou-wetland",
+        "creek-hongxing",
+        "creek-chuangjian",
+        "town-woodland",
+        "fishing-port",
+        "other"
+      ],
+      "description": "点位类型(脱敏,不暴露经纬度)"
+    },
+    "coordinates_public": {
+      "type": "string",
+      "enum": ["masked", "shared-with-team"],
+      "description": "坐标脱敏状态。公开渠道只输出 masked"
+    },
+    "weather": {
+      "type": "object",
+      "properties": {
+        "temperature_c": { "type": ["number", "null"] },
+        "wind": { "type": ["string", "null"] },
+        "precipitation": { "type": ["string", "null"] }
+      }
+    },
+    "tide": {
+      "type": "object",
+      "description": "潮汐信息;data_source=forecast(预报)/observed(实况)",
+      "properties": {
+        "phase": { "type": ["string", "null"], "description": "rising/ebb/high/low/near-high/near-low" },
+        "height_m": { "type": ["number", "null"] },
+        "data_source": { "type": ["string", "null"], "enum": ["forecast", "observed", null] }
+      }
+    },
+    "species": {
+      "type": "object",
+      "required": ["scientific_name", "common_name_zh"],
+      "properties": {
+        "scientific_name": { "type": "string", "description": "规范拉丁学名,如 Calidris tenuirostris;趋势脚本做同物异名归一(如 Eurynorhynchus pygmeus → Calidris pygmaea)" },
+        "common_name_zh": { "type": "string", "description": "规范中文名,如 大滨鹬(旧别名 细嘴滨鹬请写入 notes 或使用规范名)" },
+        "common_name_en": { "type": "string", "description": "英文名,如 Great Knot" },
+        "family": { "type": "string", "description": "科名,如 Scolopacidae 鹬科" },
+        "migratory_type": {
+          "type": "string",
+          "enum": ["resident", "summer-visitor", "winter-visitor", "passage-migrant", "vagrant"]
+        },
+        "protection_national": {
+          "type": ["string", "null"],
+          "enum": ["I", "II", "三有", "none", null],
+          "description": "国家保护级别:I/II 出自《国家重点保护野生动物名录》;三有 出自《有重要生态、科学、社会价值的陆生野生动物名录》"
+        },
+        "iucn": {
+          "type": ["string", "null"],
+          "enum": ["LC", "NT", "VU", "EN", "CR", null]
+        }
+      }
+    },
+    "abundance": {
+      "type": "string",
+      "enum": ["1", "2-5", "6-20", "21-100", "100+"],
+      "description": "数量级;参见 references/hengsha-birds-data.md 第6节"
+    },
+    "behavior": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "行为标签(开放集合):feeding / foraging / roosting / standing / flying / preening / nesting / calling / moving 等"
+    },
+    "habitat": {
+      "type": "string",
+      "enum": [
+        "intertidal-mudflat",
+        "shallow-pond",
+        "reed-bed",
+        "woodland",
+        "farmland",
+        "creek",
+        "open-water",
+        "harbor",
+        "other"
+      ]
+    },
+    "observer": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "team": { "type": ["string", "null"] }
+      }
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["confirmed", "probable", "unconfirmed"],
+      "description": "辨识置信度;unconfirmed 须写真实待核实要点。多年度趋势统计默认排除 unconfirmed"
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "data_sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "references/hengsha-birds-data.md",
+          "dynamic-sources.md#weather",
+          "dynamic-sources.md#tide",
+          "dynamic-sources.md#bird-news",
+          "observer-direct",
+          "external-photo",
+          "other"
+        ]
+      }
+    }
+  }
+}

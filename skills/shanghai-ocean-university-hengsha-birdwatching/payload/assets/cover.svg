@@ -1,0 +1,81 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="上海海洋大学候鸟湿地观察 Skill 封面">
+  <defs>
+    <linearGradient id="covSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C679"/>
+      <stop offset="40%" stop-color="#F6E0AE"/>
+      <stop offset="100%" stop-color="#B8D9D2"/>
+    </linearGradient>
+    <linearGradient id="covWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9FB69B"/>
+      <stop offset="100%" stop-color="#5A6F45"/>
+    </linearGradient>
+    <linearGradient id="covBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#2D3F4D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#covSky)"/>
+
+  <circle cx="980" cy="190" r="90" fill="#F9F1C5" opacity="0.85"/>
+  <circle cx="980" cy="190" r="62" fill="#F4D58D" opacity="0.9"/>
+
+  <path d="M0,360 Q200,310 480,340 Q760,370 1000,330 Q1100,318 1200,330 L1200,440 L0,440 Z"
+        fill="#9FB69B" opacity="0.7"/>
+  <path d="M0,420 Q220,396 460,418 Q700,440 980,408 Q1100,398 1200,408 L1200,500 L0,500 Z"
+        fill="#7A8E64" opacity="0.85"/>
+  <path d="M0,490 Q260,470 540,488 Q820,506 1100,478 Q1160,474 1200,478 L1200,630 L0,630 Z"
+        fill="url(#covWater)"/>
+  <path d="M0,560 Q260,548 540,560 Q820,572 1100,554 Q1160,551 1200,554 L1200,630 L0,630 Z"
+        fill="#3F5436" opacity="0.7"/>
+
+  <g stroke="#1F2937" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M740,180 C754,160 786,160 786,180"/>
+    <path d="M786,180 C816,160 840,180 840,180"/>
+    <path d="M740,180 L730,186"/>
+    <path d="M840,180 L850,186"/>
+  </g>
+  <g stroke="#1F2937" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M860,138 C872,124 894,124 894,138"/>
+    <path d="M894,138 C918,124 932,138 932,138"/>
+  </g>
+  <g stroke="#1F2937" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M620,210 C630,200 646,200 646,210"/>
+    <path d="M646,210 C664,200 676,210 676,210"/>
+  </g>
+  <g stroke="#1F2937" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520,250 C528,242 542,242 542,250"/>
+    <path d="M542,250 C556,242 566,250 566,250"/>
+  </g>
+
+  <g stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" fill="none" opacity="0.5">
+    <path d="M0,470 Q300,452 600,470 Q900,488 1200,470"/>
+  </g>
+
+  <rect x="60" y="60" width="440" height="320" rx="20" fill="url(#covBanner)"/>
+  <rect x="60" y="60" width="440" height="6" fill="#F2C679"/>
+  <rect x="60" y="98" width="100" height="3" fill="#F2C679"/>
+
+  <text x="84" y="108" fill="#F2C679" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">SKILL · v1.4.0</text>
+
+  <text x="84" y="172" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="800">候鸟湿地观察</text>
+  <text x="84" y="222" fill="#F2C679" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="600">横沙岛 · 长江口</text>
+  <text x="84" y="262" fill="#E8E8E8" font-family="Helvetica, Arial, sans-serif" font-size="18">East Asian Australasian Flyway</text>
+
+  <line x1="84" y1="282" x2="160" y2="282" stroke="#F2C679" stroke-width="2"/>
+
+  <text x="84" y="312" fill="#E8E8E8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">季节日历 · 识别辅助 · 物候打卡 · 笔记生成 · 伦理内置</text>
+  <text x="84" y="338" fill="#A3B0BA" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">上海海洋大学 · 长江口水生生物与湿地研究</text>
+
+  <rect x="84" y="356" width="90" height="24" rx="4" fill="#F2C679"/>
+  <text x="129" y="372" text-anchor="middle" fill="#1F2937" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">EDUCATION</text>
+  <text x="184" y="372" fill="#A3B0BA" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2">CITIZEN SCIENCE · NATURE JOURNAL</text>
+
+  <g transform="translate(900, 410)">
+    <rect x="-90" y="-25" width="180" height="50" rx="8" fill="#FFFFFF" opacity="0.95"/>
+    <rect x="-86" y="-22" width="14" height="44" rx="3" fill="#92400E"/>
+    <rect x="86" y="-22" width="14" height="44" rx="3" fill="#92400E"/>
+    <circle cx="-79" cy="0" r="6" fill="#FCD34D"/>
+    <circle cx="93" cy="0" r="6" fill="#FCD34D"/>
+  </g>
+</svg>

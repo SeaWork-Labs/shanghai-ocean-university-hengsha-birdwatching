@@ -1,0 +1,6 @@
+﻿date,time,location_type,species_scientific,species_zh,species_en,migratory_type,protection_national,iucn,abundance,behavior,habitat,observer_name,team,confidence,coordinates_public,tide_phase,notes,data_sources
+2024-04-20,07:15,east-tidalflat,Calidris tenuirostris,大滨鹬,Great Knot,passage-migrant,II,EN,21-100,foraging/roosting,intertidal-mudflat,万老师,公卫生态组,confirmed,masked,near-high,首批春迁主力;国二物种记录须脱敏,references/hengsha-birds-data.md
+2024-04-20,07:30,east-tidalflat,Limosa lapponica,斑尾塍鹬,Bar-tailed Godwit,passage-migrant,三有,NT,6-20,foraging,intertidal-mudflat,万老师,公卫生态组,confirmed,masked,near-high,远距离单筒观察,references/hengsha-birds-data.md
+2024-04-20,08:05,creek-hongxing,Ardea cinerea,苍鹭,Grey Heron,resident,三有,LC,2-5,standing,creek,李同学,公卫生态组,confirmed,masked,low,与白鹭混群,references/hengsha-birds-data.md
+2024-04-20,08:30,town-woodland,Phoenicurus auroreus,北红尾鸲,Daurian Redstart,passage-migrant,三有,LC,1,calling,woodland,李同学,公卫生态组,probable,masked,low,仅闻声未目视,references/hengsha-birds-data.md
+2024-04-20,09:10,xinzhou-wetland,Chlidonias hybrida,须浮鸥,Whiskered Tern,summer-visitor,三有,LC,6-20,flying,shallow-pond,万老师,公卫生态组,confirmed,masked,low,人工湿地外围观察,references/hengsha-birds-data.md

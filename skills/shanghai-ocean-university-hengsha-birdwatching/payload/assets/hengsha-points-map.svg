@@ -1,0 +1,127 @@
+<svg viewBox="0 0 1000 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="横沙岛观鸟点位示意图（公开脱敏版）">
+  <defs>
+    <style>
+      .h1 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 24px; font-weight: 700; }
+      .h2 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 15px; font-weight: 700; }
+      .h3 { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 12px; font-weight: 600; }
+      .b  { font-family: PingFang SC, Microsoft YaHei, sans-serif; font-size: 11px; }
+      .lg { font-family: Helvetica, Arial, sans-serif; font-size: 11px; fill: #5a6f45; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="720" fill="#f6f4ec"/>
+
+  <text x="50" y="50" class="h1">横沙岛观鸟点位示意 / Hengsha Birding Points</text>
+  <text x="50" y="74" class="lg">公开脱敏版 · 精确经纬度不在公开渠道披露</text>
+  <line x1="50" y1="88" x2="950" y2="88" stroke="#1f2937" stroke-width="2"/>
+
+  <g id="compass">
+    <circle cx="900" cy="120" r="22" fill="#fff" stroke="#1f2937"/>
+    <text x="900" y="106" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2937" font-weight="700">N</text>
+    <path d="M900,118 L905,128 L900,124 L895,128 Z" fill="#1f2937"/>
+  </g>
+
+  <g id="map">
+    <rect x="120" y="120" width="700" height="480" fill="#e8f0f3" opacity="0.6"/>
+    <rect x="120" y="120" width="700" height="480" fill="none" stroke="#9fb6c7" stroke-width="1"/>
+
+    <path d="M200,180 C220,170 260,175 280,200 C300,230 320,260 320,300 L320,420 C320,460 290,500 260,520 L240,540 L740,540 L780,500 C800,470 800,430 800,400 L800,260 C800,230 780,200 760,190 C740,180 700,175 660,180 L640,175 L600,178 L560,180 L520,175 L480,180 L440,178 L400,180 L360,175 L320,178 L260,180 Z"
+          fill="#d8e0c4" stroke="#5a6f45" stroke-width="1.5" opacity="0.85"/>
+
+    <path d="M260,540 L260,460 C260,440 280,430 320,430 L520,430 C560,430 600,440 660,440 C700,440 720,440 740,470 L740,540"
+          fill="#c0d2a0" opacity="0.6" stroke="#5a6f45" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <path d="M220,260 Q230,250 240,260 Q250,270 260,260 Q265,250 270,260" fill="none" stroke="#5a6f45" stroke-width="1.5"/>
+    <path d="M720,300 Q730,290 740,300 Q750,310 760,300 Q765,290 770,300" fill="none" stroke="#5a6f45" stroke-width="1.5"/>
+    <text x="240" y="282" class="b" fill="#5a6f45">红星港</text>
+    <text x="708" y="316" class="b" fill="#5a6f45">创建河</text>
+
+    <path d="M520,200 L530,210 L520,220 L510,210 Z" fill="#1f2937" opacity="0.6"/>
+    <text x="540" y="216" class="b" fill="#1f2937">集镇 / Town</text>
+
+    <rect x="180" y="430" width="180" height="100" fill="#fcd9a6" opacity="0.7" stroke="#92400e" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="270" y="465" text-anchor="middle" class="h3" fill="#92400e">圈围在建管控区</text>
+    <text x="270" y="483" text-anchor="middle" class="b" fill="#92400e">Restricted Zone</text>
+    <text x="270" y="510" text-anchor="middle" class="b" fill="#92400e">严禁进入</text>
+
+    <rect x="380" y="430" width="120" height="80" fill="#b8d9d2" opacity="0.7" stroke="#5a8f7c" stroke-width="1"/>
+    <text x="440" y="465" text-anchor="middle" class="h3" fill="#1f4f3f">新洲人工湿地</text>
+    <text x="440" y="483" text-anchor="middle" class="b" fill="#1f4f3f">Artificial Wetland</text>
+    <text x="440" y="500" text-anchor="middle" class="b" fill="#1f4f3f">外围可观察</text>
+
+    <rect x="540" y="430" width="200" height="80" fill="#a9b57f" opacity="0.6" stroke="#5a6f45" stroke-width="1"/>
+    <text x="640" y="468" text-anchor="middle" class="h3" fill="#3f5436">生态农业区</text>
+    <text x="640" y="486" text-anchor="middle" class="b" fill="#3f5436">Eco-Agriculture</text>
+    <text x="640" y="502" text-anchor="middle" class="b" fill="#3f5436">开放道路可通行</text>
+  </g>
+
+  <g id="points">
+    <g transform="translate(760, 220)">
+      <circle r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">A</text>
+      <rect x="14" y="-10" width="160" height="42" fill="#fff" stroke="#dc2626"/>
+      <text x="22" y="6" class="h3" fill="#1f2937">岛东滩涂观察带</text>
+      <text x="22" y="22" class="b" fill="#5a6f45">East Tidalflat · 远观</text>
+    </g>
+
+    <g transform="translate(440, 470)">
+      <circle r="10" fill="#0891b2" stroke="#fff" stroke-width="2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">B</text>
+      <rect x="-90" y="-50" width="160" height="42" fill="#fff" stroke="#0891b2"/>
+      <text x="-82" y="-34" class="h3" fill="#1f2937">新洲人工湿地</text>
+      <text x="-82" y="-18" class="b" fill="#5a6f45">Wetland Edge</text>
+    </g>
+
+    <g transform="translate(245, 260)">
+      <circle r="10" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">C</text>
+      <rect x="14" y="-10" width="150" height="42" fill="#fff" stroke="#7c3aed"/>
+      <text x="22" y="6" class="h3" fill="#1f2937">红星港 / 创建河</text>
+      <text x="22" y="22" class="b" fill="#5a6f45">Creek Watch · 骑行</text>
+    </g>
+
+    <g transform="translate(540, 175)">
+      <circle r="10" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">D</text>
+      <rect x="-90" y="-50" width="160" height="42" fill="#fff" stroke="#ea580c"/>
+      <text x="-82" y="-34" class="h3" fill="#1f2937">集镇周边林地</text>
+      <text x="-82" y="-18" class="b" fill="#5a6f45">Town Woodland</text>
+    </g>
+
+    <g transform="translate(620, 260)">
+      <circle r="10" fill="#0d9488" stroke="#fff" stroke-width="2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">E</text>
+      <rect x="14" y="-10" width="130" height="42" fill="#fff" stroke="#0d9488"/>
+      <text x="22" y="6" class="h3" fill="#1f2937">横沙渔港</text>
+      <text x="22" y="22" class="b" fill="#5a6f45">Fishing Port</text>
+    </g>
+  </g>
+
+  <g transform="translate(120, 620)">
+    <rect width="500" height="80" fill="#fff" stroke="#c8d0c0"/>
+    <text x="14" y="22" class="h2" fill="#1f2937">点位图例 / Points</text>
+    <g transform="translate(14, 38)">
+      <circle cx="6" cy="6" r="6" fill="#dc2626"/>
+      <text x="20" y="10" class="b" fill="#1f2937">A 滩涂观察带</text>
+
+      <circle cx="116" cy="6" r="6" fill="#0891b2"/>
+      <text x="130" y="10" class="b" fill="#1f2937">B 人工湿地</text>
+
+      <circle cx="226" cy="6" r="6" fill="#7c3aed"/>
+      <text x="240" y="10" class="b" fill="#1f2937">C 河道</text>
+
+      <circle cx="306" cy="6" r="6" fill="#ea580c"/>
+      <text x="320" y="10" class="b" fill="#1f2937">D 林地</text>
+
+      <circle cx="386" cy="6" r="6" fill="#0d9488"/>
+      <text x="400" y="10" class="b" fill="#1f2937">E 渔港</text>
+    </g>
+  </g>
+
+  <g transform="translate(640, 620)">
+    <rect width="310" height="80" fill="#fff" stroke="#92400e"/>
+    <text x="14" y="22" class="h2" fill="#92400e">隐私声明 / Privacy Note</text>
+    <text x="14" y="42" class="b" fill="#1f2937">稀有鸟种繁殖点不公开精确坐标</text>
+    <text x="14" y="58" class="b" fill="#1f2937">点位公开版仅按"类型"披露分区</text>
+  </g>
+</svg>
